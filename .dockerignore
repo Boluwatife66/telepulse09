@@ -1,0 +1,15 @@
+node_modules
+dist
+.git
+.env
+.env.local
+.venv
+venv
+.pydeps
+.python
+.python_tmp
+__pycache__
+*.pyc
+*.zip
+public/*.zip
+data/*.bak
